@@ -3,7 +3,7 @@
 
 package:
   name: r-dupree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e098c9bf603b4ccef208a077852cf8a890f906b08865e96006a27ae8c3070c61
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
